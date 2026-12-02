@@ -1,0 +1,49 @@
+# wechat-viral-writer 2.0.0 运行参数
+# 【事实】这是默认值的唯一来源。改参数只改本文件，不要改脚本。
+# 【事实】v1 定义了 20 个参数但 run.py 一个都没读；v2 由 run.py 启动时加载并校验。
+# 语法限制：脚本的极简解析器只认「key: value」和缩进列表「- item」，不要用嵌套映射、锚点或引号包裹的复杂结构。
+
+topic: ""
+goal: 涨粉
+audience: 泛职场人群
+style: 情绪型
+length: 2000
+length_min: 800
+length_max: 4000
+platform: 公众号
+cta: 关注引导
+
+title_count: 12
+title_pattern_classes: 8
+title_max_per_class: 2
+title_similarity_max: 0.80
+title_max_len: 30
+
+pass_score: 85
+gate_redline: 0
+max_recheck: 1
+detail_density_min: 3.0
+
+platforms:
+  - 公众号
+  - 小红书
+  - 知乎
+  - 今日头条
+
+goals:
+  - 涨粉
+  - 阅读量
+  - 转化
+  - 品牌
+
+styles:
+  - 情绪型
+  - 干货型
+  - 故事型
+  - 带货型
+
+cta_options:
+  - 关注引导
+  - 点赞在看
+  - 私域引导
+  - 商品转化

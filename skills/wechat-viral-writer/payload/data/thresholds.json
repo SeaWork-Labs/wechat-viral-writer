@@ -1,0 +1,30 @@
+{
+  "_comment": "质检阈值唯一来源。改数值不要改脚本。",
+  "pass_score": 85,
+  "redline_max": 0,
+  "length_tolerance": 0.15,
+  "detail_density_min": 3.0,
+  "paragraph_min": 5,
+  "sentence_len_cv_min": 0.35,
+  "ai_term_per_1k_max": 4.0,
+  "sequence_word_max": 4,
+  "title": {
+    "min_count": 12,
+    "min_classes": 6,
+    "similarity_max": 0.80,
+    "max_len": 30
+  },
+  "deai": {
+    "cliche_per_1k_max": 3.0,
+    "cv_min": 0.38,
+    "sequence_max": 3,
+    "vague_adj_per_1k_max": 5.0
+  },
+  "scores": {
+    "structure_max": 20,
+    "content_max": 30,
+    "expression_max": 25,
+    "compliance_max": 15,
+    "platform_max": 10
+  }
+}

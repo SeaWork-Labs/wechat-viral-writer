@@ -1,0 +1,5 @@
+# 技能运行本体：零第三方依赖（仅 Python 标准库，离线可跑）。
+# 下面这一项只在重新生成图标时需要，见 scripts/make_icon.py。
+# 若不重出图标，不需要安装任何依赖。
+# 安装：pip install -r requirements.txt
+Pillow>=9.0
